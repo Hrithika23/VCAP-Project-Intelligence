@@ -39,7 +39,7 @@ st.caption("Zulip-powered Project Intelligence and Management")
 
 API = st.sidebar.text_input(
     "Backend API URL",
-    value="http://localhost:8000"
+    value="https://glutinous-thread-conclude.ngrok-free.dev"
 ).rstrip("/")
 
 
