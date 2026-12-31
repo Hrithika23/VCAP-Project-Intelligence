@@ -1159,7 +1159,7 @@ elif page == "Project Workspace":
         chat_tab, mom_tab = st.tabs(
             [
                 "💬 Project AI Chat",
-                "📄 MoM & Reports"
+                "📄 MoM "
             ]
         )
 
@@ -1267,7 +1267,7 @@ elif page == "Project Workspace":
             )
 
             report_date = st.date_input(
-                "Select Meeting Date",
+                "Select Date",
                 value=date.today(),
                 key="workspace_mom_date"
             )
@@ -1342,16 +1342,16 @@ elif page == "Project Workspace":
                     #     use_container_width=True
                     # )
 
-            st.divider()
+            # st.divider()
 
-            st.subheader("Report Information")
+            # st.subheader("Report Information")
 
-            st.info(
-                "The current backend provides MoM generation. "
-                "A saved-report history and EOD report feature "
-                "will need their own backend API endpoints "
-                "before they can be displayed here."
-            )
+            # st.info(
+            #     "The current backend provides MoM generation. "
+            #     "A saved-report history and EOD report feature "
+            #     "will need their own backend API endpoints "
+            #     "before they can be displayed here."
+            # )
 
 
 # ==================================================
